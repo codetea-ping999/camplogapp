@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340">
+<rect width="960" height="340" rx="20" fill="#fff3d8"/>
+<g font-family="Arial,sans-serif">
+<rect x="18" y="18" width="400" height="304" rx="14" fill="#ffd28a"/>
+<circle cx="295" cy="101" r="49" fill="#fff6d2"/>
+<path fill="#66988a" d="M18 184L148 61L278 203L369 124L418 165V280H18Z"/>
+<path fill="#255950" d="M18 230Q180 178 418 224V308Q418 322 404 322H32Q18 322 18 308Z"/>
+<path transform="translate(71 104)" fill="#173e38" d="M0 0L-24 56H-14L-33 92H-4V115H4V92H33L14 56H24Z"/>
+<path transform="translate(109 151)" fill="#173e38" d="M0 0L-24 56H-14L-33 92H-4V115H4V92H33L14 56H24Z"/>
+<path transform="translate(362 130)" fill="#173e38" d="M0 0L-24 56H-14L-33 92H-4V115H4V92H33L14 56H24Z"/>
+<path transform="translate(329 170)" fill="#173e38" d="M0 0L-24 56H-14L-33 92H-4V115H4V92H33L14 56H24Z"/>
+<path fill="#ef883f" d="M115 270L190 143H264L336 270Z"/>
+<path fill="#ffbd59" d="M115 270L190 143L262 270Z"/>
+<path fill="#713a28" d="M149 270L190 192L228 270Z"/>
+<text x="452" y="62" fill="#965020" font-weight="600" font-size="17">CAMP LOG    /    FICTIONAL ENTRY</text>
+<text x="452" y="117" fill="#173e38" font-weight="600" font-size="40">Emberleaf Hollow</text>
+<text x="452" y="156" fill="#173e38" font-weight="600" font-size="21">18 Sep 2026    ·    Sunny    ·    Sectioned</text>
+<text x="452" y="208" fill="#965020" font-weight="600" font-size="16">GEAR USED</text>
+<text x="452" y="239" fill="#173e38" font-weight="600" font-size="24">Pine tent   +   Glow lantern</text>
+<text x="452" y="294" fill="#173e38" font-weight="600" font-size="21">Next time, pack two longer stakes.</text>
+</g>
+</svg>
