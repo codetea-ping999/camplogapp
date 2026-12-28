@@ -29,38 +29,9 @@ From the project root with both Supabase variables unset, run `npm ci` and then 
 
 This illustration is an invented example. No coordinates or photos are needed.
 
-## Local Setup
-
-1. Install dependencies:
-
-```bash
-npm install
-```
-
-2. Copy environment variables:
-
-```bash
-cp .env.example .env.local
-```
-
-3. Add your Supabase values to `.env.local` if you want real backend mode:
-
-```bash
-NEXT_PUBLIC_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
-```
-
-4. Start development:
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
-
 ## Demo Mode
 
-If `.env.local` is empty, the app falls back to local demo storage in the browser.
+No env file is needed. Leave both variables below unset, including in your shell. If either is missing or empty, the app uses browser storage.
 
 - Demo email: `demo@camplog.app`
 - Demo password: `password123`
@@ -68,6 +39,13 @@ If `.env.local` is empty, the app falls back to local demo storage in the browse
 Demo records and attachments share the browser’s localStorage quota. Clearing site data removes them. Demo passwords are stored in plain text. Use only fictional data and never reuse a real password.
 
 ## Supabase Rollout
+
+For an optional backend, manually create `.env.local` in the project root. Replace both dummy values before starting or restarting `npm run dev`. Even dummy values select backend mode when both are nonempty.
+
+```dotenv
+NEXT_PUBLIC_SUPABASE_URL=https://example.invalid
+NEXT_PUBLIC_SUPABASE_ANON_KEY=dummy-anon-key
+```
 
 Run the SQL in this order:
 

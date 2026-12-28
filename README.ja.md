@@ -8,7 +8,7 @@
 
 ## 架空の記録を作る
 
-SupabaseのURLと匿名キーを設定せず、リポジトリ直下で実行します。
+デモに環境変数ファイルは不要です。シェルでも下記の2変数を未設定にして、リポジトリ直下で実行します。
 
 ```sh
 npm ci
@@ -25,5 +25,14 @@ npm run dev
 ## 保存先と制約
 
 デモはブラウザの localStorage に保存します。サイトデータを消すと記録も消えます。添付データは保存容量を消費し、デモのパスワードも平文で保存されます。実際のパスワードや個人情報は入力しないでください。
+
+## 任意のSupabase接続
+
+リポジトリ直下に `.env.local` を手動で作成し、下記のダミー値を両方とも置き換えてから `npm run dev` を起動または再起動します。両方に値があるとダミーでも接続モードに切り替わり、片方でも空ならデモになります。
+
+```dotenv
+NEXT_PUBLIC_SUPABASE_URL=https://example.invalid
+NEXT_PUBLIC_SUPABASE_ANON_KEY=dummy-anon-key
+```
 
 Supabaseを使う場合は[セットアップ手順](README.md#supabase-rollout)を確認してください。認証、データベース、添付の保存先が切り替わります。PWAの確認には[本番ビルド](README.md#pwa)が必要です。
